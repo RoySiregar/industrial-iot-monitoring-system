@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# .NET
+bin/
+obj/
+appsettings.Development.json
+
+# Node / Vue
+node_modules/
+dist/
+
+# Others
+.DS_Store
+.env

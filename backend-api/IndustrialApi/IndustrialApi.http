@@ -1,0 +1,6 @@
+@IndustrialApi_HostAddress = http://localhost:5224
+
+GET {{IndustrialApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
